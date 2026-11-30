@@ -898,7 +898,7 @@ function estimatedSeconds(question){
  return 60;
 }
 function requiredCount(items){
- if(items[0]?.topic.startsWith('2.4.4. ')&&items[0].id.startsWith('10-W4L4-'))return Math.max(1,items.length-19);
+ if(items[0]?.topic.startsWith('2.4.4. ')&&items[0].id.startsWith('10-W4L4-'))return Math.min(18,items.length);
  let seconds=0,count=0;
  for(const item of items){
   seconds+=estimatedSeconds(item)/STUDENT_PACE_MULTIPLIER;
