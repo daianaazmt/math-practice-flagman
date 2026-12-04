@@ -154,7 +154,8 @@
    <button id="teacherSignIn" onclick="teacherLogin()">Войти через Google</button>
    <button type="button" class="secondary" id="openTeacherWhiteboard" aria-haspopup="dialog">Открыть доску учителя</button>
    <button type="button" id="openTeacherChat" class="secondary">Чат с учениками <span id="chatUnread" class="chat-unread" aria-live="polite" hidden></span></button><button class="secondary" onclick="exportExcel(this)">Скачать Excel</button>
-   <details class="teacher-links"><summary>Ссылки ученикам</summary><div id="teacherPracticeLinks"></div></details>
+   <button type="button" id="copyPracticeLink" class="secondary" onclick="copySelectedPracticeLink()">Копировать ссылку</button>
+   <details class="teacher-links"><summary>Ссылки ученикам</summary><button type="button" id="downloadPracticeLinks" class="secondary" onclick="downloadAllPracticeLinks()">Скачать ссылки (.txt)</button><div id="teacherPracticeLinks"></div></details>
   </div></div>
   <p id="firebaseMessage" class="muted" role="status"></p>
   <div class="teacher-controls">
@@ -856,19 +857,30 @@ function readClassAssignments(value){
  assignmentTimers=timers;
  assignmentsReady=true;
 }
+const directPracticeRequest=new URLSearchParams(location.search).get('practice');
+function practiceForStudent(grade,request){
+ const available=questions.filter(q=>q.grade===gradeLevel(grade));
+ if(request===null){
+  const assigned=classAssignments[grade];
+  return assignmentsReady&&available.some(q=>q.topic===assigned)?assigned:'';
+ }
+ const route=request==='2.1'?'2.2.1':request;
+ return available.find(q=>q.topic===request)?.topic||
+  available.find(q=>practiceRoute(q.topic)===route)?.topic||'';
+}
 function assignmentOpen(){
- return cloudReady&&assignmentsReady&&!cloud?.isTeacher&&!!$('topic').value&&classAssignments[$('grade').value]===$('topic').value&&!!$('studentName').value.trim();
+ const topic=$('topic').value;
+ const grade=$('grade').value;
+ return cloudReady&&!cloud?.isTeacher&&!!topic&&!!$('studentName').value.trim()&&
+  (directPracticeRequest!==null||assignmentsReady&&classAssignments[grade]===topic);
 }
 function refreshTopics(){
  const grade=$('grade').value;
  localStorage.setItem(KEY+'_class',grade);
- const assigned=classAssignments[grade];
- const request=new URLSearchParams(location.search).get('practice');
- const matchesLink=!request||request===assigned||!!assigned&&practiceRoute(assigned)===(request==='2.1'?'2.2.1':request);
- const available=assignmentsReady&&assigned&&matchesLink&&questions.some(q=>q.grade===gradeLevel(grade)&&q.topic===assigned);
+ const available=practiceForStudent(grade,directPracticeRequest);
  const topic=$('topic'),previous=topic.value;
  topic.replaceChildren();
- if(available)topic.add(new Option(assigned,assigned));
+ if(available)topic.add(new Option(available,available));
  if(previous!==topic.value)startTopic();else renderStudent();
 }
 function startTopic(){selected=0;renderStudent()}function getRec(){
@@ -924,8 +936,11 @@ function renderStudent(){
  wait.hidden=open;
  if(!open){
   const grade=$('grade').value;
-  wait.textContent=!cloudReady||!assignmentsReady?'Подключаемся к расписанию практик…':
-   !$('topic').value?(classAssignments[grade]?'Эта практика пока не открыта для '+grade+'. Дождитесь ссылки на назначенную работу.':'Учитель ещё не назначил практику для '+grade+'. Страница обновится автоматически.'):
+  wait.textContent=!cloudReady?'Подключаемся к практикам…':
+   directPracticeRequest!==null?
+    ($('topic').value?'Введите имя и фамилию, чтобы начать практику.':'Практика по этой ссылке не найдена. Проверьте ссылку.'):
+   !assignmentsReady?'Подключаемся к расписанию практик…':
+   !$('topic').value?'Учитель ещё не назначил практику для '+grade+'. Страница обновится автоматически.':
    'Введите имя и фамилию, чтобы начать назначенную практику.';
   return;
  }
@@ -1392,7 +1407,7 @@ let practiceDurations={};
 let practiceServerOffset=0;
 function durationFor(grade,topic){return Math.max(1,Math.min(180,Number(practiceDurations[durationKey(topic)])||20))}
 function currentTimer(){
- const timer=assignmentTimers[$('grade').value];
+ const timer=directPracticeRequest===null?assignmentTimers[$('grade').value]:null;
  if(!timer)return {active:false,remaining:Infinity};
  const elapsed=Math.max(0,Date.now()+practiceServerOffset-timer.startedAt);
  return {active:true,minutes:timer.minutes,remaining:Math.max(0,timer.minutes*60000-elapsed)};
@@ -1441,6 +1456,28 @@ setInterval(()=>{if(!$('student').classList.contains('hide')&&$('topic').value)u
  
  renderTeacher();
 }
+function practiceUrl(topic){
+ const url=new URL(location.pathname,location.origin);
+ url.searchParams.set('practice',practiceRoute(topic));
+ return url.href;
+}
+async function copySelectedPracticeLink(){
+ const topic=$('teacherTopic').value;
+ if(!topic)return;
+ const link=practiceUrl(topic);
+ try{
+  await navigator.clipboard.writeText(link);
+  $('copyPracticeLink').textContent='Ссылка скопирована';
+ }catch{
+  prompt('Скопируйте ссылку на практику',link);
+ }
+}
+function downloadAllPracticeLinks(){
+ const grade=gradeLevel($('teacherGrade').value);
+ const topics=[...new Set(questions.filter(q=>q.grade===grade).map(q=>q.topic))];
+ const lines=topics.map(topic=>practiceLabel(topic)+'\n'+practiceUrl(topic));
+ download('math-practice-grade'+grade+'-links.txt',lines.join('\n\n')+'\n','text/plain;charset=utf-8');
+}
 function teacherTopics(){
  const current=$('teacherTopic').value;
  const items=[...new Set(questions.filter(q=>q.grade===gradeLevel($('teacherGrade').value)).map(q=>q.topic))].map(topic=>{
@@ -1461,11 +1498,13 @@ function teacherTopics(){
  week.disabled=term.value==='other';
  const shown=inTerm.filter(x=>x.week===week.value).sort((a,b)=>Number(a.lesson)-Number(b.lesson));
  setOptions($('teacherTopic'),shown.map(x=>x.topic),practiceLabel,current);
+ $('copyPracticeLink').disabled=!$('teacherTopic').value;
+ $('copyPracticeLink').textContent='Копировать ссылку';
  const menu=$('teacherPracticeLinks');
  const opened=new Set([...menu.querySelectorAll('details[open]')].map(node=>node.dataset.group));
  const link=({topic})=>{
   const route=practiceRoute(topic);
-  return route?`<a href="./?practice=${encodeURIComponent(route)}" target="_blank" rel="noopener">${safe(practiceLabel(topic))}</a>`:'';
+  return route?`<a href="${safe(practiceUrl(topic))}" target="_blank" rel="noopener">${safe(practiceLabel(topic))}</a>`:'';
  };
  const section=(key,label,body)=>body?`<details data-group="${safe(key)}"${opened.has(key)?' open':''}><summary>${safe(label)}</summary>${body}</details>`:'';
  const markup=ordered(items.map(item=>item.term)).map(t=>{
