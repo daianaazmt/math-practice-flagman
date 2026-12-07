@@ -1808,6 +1808,7 @@ function renderTeacherTask(questions,ids,count,klass,topic){
  if(!oldItems.size)panel.innerHTML='<div class="task-review-guide">Нажмите номер задания в таблице, чтобы увидеть ответы класса. Нажмите число попыток, чтобы открыть историю ответов.</div><div class="task-review-toolbar"><strong>Задания практики</strong><button type="button" class="secondary" id="toggleTeacherTasks" onclick="toggleAllTeacherTasks()">Развернуть все</button></div><div id="teacherTaskItems"></div>';
  const items=questions.map((question,index)=>{
   const item=oldItems.get(question.id)||document.createElement('details');
+  if(!oldItems.has(question.id))item.open=true;
   item.className='task-review-item';
   item.dataset.id=question.id;
   if(!item.firstChild)item.innerHTML='<summary><strong></strong><span></span></summary><div class="task-review-body"></div>';

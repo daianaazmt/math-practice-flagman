@@ -396,3 +396,126 @@ const integerRadicalQuestions = {
     ]
   }
 };
+
+Object.assign(integerRadicalQuestions, {
+  "G11-W01-L1-Q06": {
+    "prompt": "Evaluate the expression exactly. Use real roots.",
+    "answer": "-1/2",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRrACAABXRUJQVlA4TKMCAAAvbsAJAIUsSJJN25pr27Zt32fbtm3btm3bNq6NZ9s2+mPvs89ZK/bFZ0T/JwDluaS8zP0bDdavv8rLtUPMWhLHXEz8rpIGQaFRZ8R+VYe8joRKPwDZxn9FTk2Xl6LNgpTK+ka18qUAuGDyR6R3kbzMfg8gTbvCwX3Rpnek9HYzPwvRSpDXUQBQ3eEH8NG8tRTgYtgXQdZg2XjRA8CzpQLDDgBQX/+vJEScFEy4JBsnvHKAFY8F2t0Ezei2gi8PgWzTR4Kqf1n8mB9nomleYdVfPjBzPDAKwtDA/8BvF7qu4GVMQEjMUQB41AEM3wYTOUbYEFX4zsetIHyaJbKO+j573FGDUhVIXbKPRVcyuwhgvw5NVMUDqqAU/O9sLxDBTEOi+BH0RAX1vrKwovkQDqMITsbMGgOFPwseopsrpKb+F3xqCJYGdERkNQVzkhk+SRGAB8bzJfyboJ4i2LmKSRINF2lL3TmB8xWx3IlHz8wxr/FXQuEZuxGC1s+ZXNbRmPrwx50h5PSEl/X/xG4kmWn7zfgFycN8AfypDrZptdSISHPgS/DC9CrdAs5OY7QrjKzDrcl+tRz8s54J9CuQMIGUfABgPlkeA3DEnBZLm0BKPuAEXWKBypA4y0LJx8BrfdoC4SYy/SlpXYIwkowTRF/wckTtRe4gKao8TvRa5BVRgSTxB1QBfP8wWDX5ApudkjI4IIZiaFyr+h82OURbRDaSxgcOONyk1R5s/4eQ5TEAR8ypCTg628FLz7H5TVW809zDCEW2RNbh1kR+L3lqWmXVxR0hhgUqQIcvrPB2QoSxhmnCvO/g6RUAvNbrrApZ96tesjzRHFSi/Kth+KhE6aO+CyXpUFqFknQULURJOoFmoiSdSw1TUlJSskuMCiTqUmKUBgEA",
+      111,
+      40
+    ]
+  },
+  "G11-W01-L1-Q12": {
+    "prompt": "Evaluate the expression exactly. Use real roots.",
+    "answer": "-1/2",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRvACAABXRUJQVlA4TOMCAAAvh8AJAIUsbNvORvrGxtq2bdu2bXvH9szatm17N2tbo7Wt4j3In7/JX1x7GNH/CcB/fdLSuhj8Ie67Hxbt/G6BupP5ChH6S6N2ZcpXOcr62xQWfTo0/gxc99YzDkdbtHtrABzrV8Qtd9eHspPEfK8E4KSPjjHynkWL/wSgc6PFpzaW87zDSJQkSdJxjCyQ8RiYDWDR/QDgLQC8cxvI2AuTT1X4Lrs20VK9Hgbg5TwZu0RTtVDpkCzktKU6WOQGsDCNI91xAiOrg0/bW0rfU4DrvqmyxnoNbkc0ye7kXTnsEyOZOPMLgdhgwA/KhmaeqQCuT9h1emFejzsKb6qVKldtHwCk9oP6T4koZ+VcRDluy17XUrSn3mI8KoOvcRyj7DdDOdWriwLv3O0aPMkS+gzAuXxU8A94rxOdUCGZ6pmGkk823FGaTIvB2yKvCm1+aPD7B5jniHZzjaaCRkEC4gKg6EezwN08H89Fo+xre4joQ7E8fzJSJAS5WjFMIYRiwZ3s2VXJEGIvyTYtFkHnTnN5NpF9uijIe5aVSO0lSZKuA+jht+3EvNxe95TuHs0xTdbzlQhbiW7zNKUWEGaFgVWPmPkAxJTzccje8yF4pxQHoGsKAT/npTbgTLWnreIIeo4eAceiBNA1oywvecIo818LY8gaC4y5wxFCJiYrGHqS10VwGgvQeJgYQiYmi4dB1YGG4IzLZGIay9ifPM6A9zjRHVOW15JXJu9azNdmsNfu9c0JPCobB5P7SXD3oqpQN5nqwWx/eywOP6nZCHI7Bu4vbrRIFBKShY4tmuq0GkOuR8C/gNy/iiL0aqe+0HgKuR6GiZWpD8ziWL8ibrm7PlTto+NWjS4QZa3FjmLdITplHp0bLT61sZznHbXQ77tGJ4mzH2s8FTKax1sAeOc2UDWrW6KpjZDuOME2MDTzTLUNRtlvhk04mRbDJvSjWbAJQygWNmEitZckSbpu/eoRM5/1s30BAA==",
+      136,
+      40
+    ]
+  },
+  "G11-W01-L1-Q18": {
+    "prompt": "Evaluate the expression exactly. Use real roots.",
+    "answer": "-2/3",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRsoCAABXRUJQVlA4TL0CAAAveMAJAIUsSJJN25pr27ZtPtu2bdu2bdu2bdu2jYP+2DprvX0i3mdE/ycA/5uJpcrp+oLft9/V5cQWjmoTx1wM/smoUkJyxj6xPyWhrr3B+BNw0VErsmekutxYCuBZx3x7OiSxr6ijbfxyKQCHnDQibW+oy9iPAA55lKwsNd+s/e59k+fLaBviuh+iRaCufQBAB2yTeGIzHooPp3wTXOiqGq9aAXgxXQA5A21/KUPabsGgI6qxK+ISMOupoiKpyyLMAgZpJb49Bi46PxEU17L4NTHHydy10BwtHxg9EOgDRVEOLjMO9jJtJ/E6Ky4pazsAPGkEhu8TifzTvIgK/eTjTgK+jFEWQasAtDR7JyZ32gYWzcnlMICNVjTYEI+okCLE3lt5TVk2fQSwgQ4oq/CdhQdNhLAHpXHSb0w/KGshcUjGab3gS2WwtKNtInMpkZPzqUMMsJNWAGhu+UlCN8j0lGD1HCYFqKdIfWrJCQKPSaxb15sGr9sJACWcpu7rZtoXktf3+fQS1H3J5KiV2fDHv+51o4BnvCzUSZBokOBbZx+LyMl6KaBHNABNSbA9U8aEiMw7vwYvnB6nO8D+EYzWpJBnqif5zlUXnedooMM1GYNI4SMAE8l9B4BtrjRV3iBS+Ig7NMsGikLmGDeFT4G3trQMwiXk/FvWgjxhOjnmib7ib5vJq8td5BhyJ9FbkTdE12SJP6JC+Fd/2c0ZeojNalnnOCAuxVC1TEkNm0tEy0QWk9knDrheYtEQbPVJ5L4DwDZXqgbeTpT0tXIvstNgH8zXMcINbyLPVE+imNfcbe+w6vDG0rTGUGj0jRXeD0pzNHPOm/AT3Ilq/IsbTP3jShslnebFQPOdRqkakcN6GOUHZ7fVtVhplISVXXTGaiS9NlL6ks4a41Onz7rDq8rSNBjfadmuZq4lt+J/IAA=",
+      121,
+      40
+    ]
+  },
+  "G11-W01-L1-Q24": {
+    "prompt": "Evaluate the expression exactly. Use real roots.",
+    "answer": "-5/2",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRvACAABXRUJQVlA4TOMCAAAvfcAJAIUs2tqON3pqjW3btm3btm3btm3brt0xorHt9Ln4v/z5v78pLiP6PwFMMIf9sYt1AmW//e7Qbh+X1g4xVxfTfmrStHCx0hdFf+rQoY+jpp/IkCT/BefnOLS7OxS+NbwT149QQ/Jq0n+CAXcd2oKPJP3dqx47XCbZYzUDsqe4RGF1OvTxJFkn4y/yc4oOashrxb8pgkc4qld9Sb5YpUjUlSSbeP9XxZLnFFOvO6qzuUPJtWaFe29Fazyy8c1IhiQzKWr9l3OlXSb3lMWHvlJhTgwY9MF5U8jxVBYrFE3+zYo7Nl6XLVi07CmSNHWlTGsfIH3pPF64qaIu9POwML/MF2zGoBfmbi7ws6F25WEpg1DUj+TfKy9sbUFzjQyoah8LPN4TKeC8RECFsbBo0Pi7jOvI9Il2vkyWLUpHE+dPpM3fkUb2zka1ftGKL80oswmW0d6mOG/QUVCJ6bZIGpIsUWGd6uyr2Ldexm933H00um79kaG29qAT9cQsN0Vh005dXJii7n8VURfTj1V0eCnDD9jsCQBOE0VvU6V6p68tVtH9ysnd88/9Q9Wj85H8V4cyjwJuJe78NvYHNgraYBf1JfUWHpKXZkvZCSR6S5INkeE/yaOoR8dhTTOPHBypYirsNJCHgAFUXgOCyI/pfIyaTIWdBr2wZzmyBlXOT2mnmbwCrBS8BQ6SPbGUmmyuqCyFJBWFr3Rz0ulV2HA1Wr4ENgi+APvIokidNm3atKmAVGmHqBEbUJU6/+WzfsZVOcyBcYIQ4JZCbVcdQKKILerX+SdpIjL/VgxAst+0bQAM1FADHW5360LJH1Ki2w9ytxtmM+Zc6prbK1ObB1p8cD0oizcTIXHpLEA7awxqVXP9tb1FE0VqwK7fpNHUL5t7sup7ohmD3pDkW68eWsSm+evEahbX4bGZtW4iU2w20Hk/Y/FRWM9YfDyWMRafinmMxRehma+vr29IbFUVwqyxVRwUAA==",
+      126,
+      40
+    ]
+  },
+  "G11-W01-L1-Q30": {
+    "prompt": "Evaluate the expression exactly. Use real roots.",
+    "answer": "-5/3",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRuwCAABXRUJQVlA4TOACAAAvh8AJAIUk2rYNSXpl27ZttW3btm3btm3btm3bVlbmHUTEj4yfWD2M6P8E4L8+KWlY1P3A77sfeu3kVo7qkO5yMeSXQpUTkjP2i/0tBb3eBwp/Bi455ovsHaXXbi4D8LxTAXs6LLG/mKNt/AopAIedVCLtbuq1cZ8AHPYoVUVqgVmHPfunLGBoF+J6AKJFodf7AoAa2C7x1GYCZB9J+S642E1fvW4N4OUMAVgG2f6Wh7Q9gsFH9dXuiMvA7GeyiqYujzALGJwv8f0JcMn5qaBEvgLXhpf0tnBMH/pJ5DExBnOBMYOAvpAV5eAy81Bv0/YSb7LikrJ2AMDTxtD+AyLyTfcj8rkmeJ0naUoN+LibgK9j5UXQagCtzN6LsU7fqMB9jyEPAZwIotA/YL1EdEgLj6mwPMTeX3VdXjZ9ArCRDsqr+EOB3z8geoJoK1MHCtVw0n9sf8hrKXGY4YxG8LUKeHSiMSx/XGkEOLmQOlQLu2glgBaWnyXUg01PC9bM5UFlS9NZ1pDpc14QeFxi/fo+NGT9LgAo6TRtf3fTfpC8sd+nt6DeKx7WE11jKUVlwc0itQSJBgm+d/GxiJyikQJ6RgNQlQKHnwOpIhifmtJ6fjg9QXeBAyM5UJUmj5csQ8n9r55Re44BOl5nGEwyH0uo65HDGTBqQqgLZA4mmY/5Q/NsoBgYx7rJfCamaUJ2x8B6kOi6nIV5wnRyzBN9rQPbTV5f6cqiZU0Lsj0M5vqUCe0+psLQ2d92c4cdVqwt2RwA8xcbmsMLcSmGamVLqZTqSNb7wD6LbL/ywvVSi0ZQuCdZ74XMdGoInThZytfKvegurX00X6/QKSLPPPGRYteJjujGjo6rj2wqQ2u1hcbfFTpMjI3FulCYRjdEVf4ltGZw48oYA2rVy0Hmu4yB6kQOG2AMPjy3vZ7FKmNAWMVFbSSMojfGgaaUs8rg1e27/sjqcjQdBn96tquZa6lt+P8J",
+      136,
+      40
+    ]
+  },
+  "G11-W01-L1-Q36": {
+    "prompt": "Evaluate the expression exactly. Use real roots.",
+    "answer": "-3/4",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRswCAABXRUJQVlA4TMACAAAveMAJAIUsWtuOLXqyXWPbtm3btm3btm1n23aNbXsm3Aff+33//7594TCi/xOAgmbiqXJZyyDu+5/qEnxXoCEksBBrfnPqXbNOQ0/Wv05Q1yXg/AWIscxkuG9Sl+RzALxGVzQpMShN4kvMD3IAfK0yGNOS1WXbZwAD2h/1u1zbPJGxIzQ0NDRDwbSytl5gtoW6LgWAdwDw3mQcwxEa+9X9IYmepxpvJgN4dUDCrtpJW6jvJlntrxquFWOBw88VvNCfyyikZ9UrXu7HUyDG+pmkQyaPP7uaWunbtj6aKQa2rAKWQj6rs/kzADFz7/gfLmWWKPO2cfXajZ0A4NlocPxYi6hE/cJErX+LkV4T37YqmK57FfLPLAbKKN1/k8cEsvEDcMuI1mjjCbXWCNUeXEqUW0BHobRrKS30/MnDgXZBupDqC7J863LILqU9UNyltJKwbMm3PuBpRo6MY1RLkKh6a2VW0xYofmI+SC5rtW6o5MpRLi1pEWMETRIEpQJZO6hPaGhoaAyAoUtv+BwoYZEsl+RZdLFk2GsuAUZ6G57+eTCfSr4Q5VQWqzUxSwPYXNtKr8iwNChdWAVARifwDe+qQ0T6c95CFEGDKB3w2sjpal0qVK8QFTumLlmFtgAzExWsJg2fANhF9s4AHG1pn7LVpOET4TC+CdAOCrfaafgceG9K5yE9S9Z/FZ1sLm1Als2Zb8Rz1HkTN1eJNl2I3jPeESUqYj+h1sipf8yOrvPlc0VRpAAkJAv9unbK4BNLdJ5xhvS+CCD0WYNR4Jtdm+ydATjaUn/khLHUX2uf9K9zQnIRokL1ChFVfZsTvMwstYfRP3jh4+r6lnrWzXf+Rg74XX5raQ7qvqBWRi4VZRCK3CmjzlTkUpuLfs2lnhkf+/LlS8leX/7lOr4kezrX+eIrLdzK902uwy7dH7l1Lpa3BA==",
+      121,
+      40
+    ]
+  },
+  "G11-W06-L1-Q06": {
+    "prompt": "Solve over the reals. Check for extraneous roots.",
+    "answer": "2",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRk4DAABXRUJQVlA4TEEDAAAvwMAGAAUtSLJN21Yf69q2bdu2bdu2bdu2bd9n29f2vfvsjnh74qxx/BfRfwdu2zgSfb37ZmZ338DoJohwiYRa3Ivqrz9UY1Tv5LQoX69vo3wVGdW7OyjKN/5ilK+KS/VuXsn4vonKr3SFg3fzi8cLzDbkiZCvJldN4RevyMSn4eDe5v6lg5He7s/2VDzOB6QpnBwo/1bc44JA1iJBSPmTiF8ApCqSGkj5lbz5ABAWi/equiDhBZL7AjDBod9R3qo2kl0nX7RAzk8Sfk464VeSV9Ij03vpelxbefjuuWFR97UqKeYpXzAUhaV9A2whyTdpsFZkmms1rwAHnQtTthvdcHu8aEBVCA4rViGf8jcjvrI6/suAvk4th7c6hj1RmZKJjxn2fsJCx3tf99ixUlMWwxRt0M3DlRvD//csL1q7nZqCZFRMQ3CooE/BWGzvJ+yb0ymHe7T6T3MpwGfKH+9+Hoy0fyu/4zCC7/NdWdT6RKeWmC7wm3GllLbkntVu4CtrP/k7Q3OQ/GQ6gLxZ0wuA74D7VFMOfVz1UfotHbsNbPN4mxa4a9ytwZLfbZ6lQ117P3lX8CN5ZqrBzoJIVigZUq3S1yb8GyPfM4lVXRLJz5HPGgG4LPdYdST919ovHIQmm0H2/Vo3D0mOkjycCIuopgmQ6R4lxvK39ECqPP7oDnwpJbQV4t4gzf2cTBkH2LkEWYmah8HYrPyAjUjwXuFuDewh7aupCOLZV9OTUbkC41Y6cR14KMTdASGXSNLUz1E9Jw573ftioO6Y3voB8LViMHxRRnDHQHI10lPmJe4uCD5PD3O/cLhDvgtZOem8bofRbY/pSHErHg6Kqo3+lJmBPRF0hgpjv/DBRjWrfdJ9Du3OBvg8U4Yx3ueciJwuQee9/H+WeawvAk9p08XcL3xs9Gtnmk/5DS9pTHKvT8AF8mUSrJZw6+BH0rUtPmZSxFAEnqTK0i98PPHdTUO+TQHlg5DzPnk2wGcfSc5FqjcC1iMwe5GE8B5HEdeAZNpynGrrJ+CvxIkTx4V34sSJ61FL+1fmo/HxheP5JCg99y15Jy5WqcszDaYK+L5b7vgB6TvcoYzzMKS9rZ+A36GnPGMBIQA=",
+      193,
+      28
+    ]
+  },
+  "G11-W06-L1-Q12": {
+    "prompt": "Solve over the reals. Check for extraneous roots.",
+    "answer": "3/2",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRhIDAABXRUJQVlA4TAYDAAAvz8AGAIUk2LZN21nfZmzbtm3btm3bScu20bJt2/r+sZO3qv479x4Er9KL6D8EN5IUSa6F46tY3i/QxQ3+9PkLNY9wMeffqtLF2DfV1eh5y9WoQBfj0kBXY9wxV6PyT6vDzVN7JyrQL8K4iLX9SvkjXYLfEnB9UpXkXsGFJ8RL/NaFn7Wj6FdXIEWRrH44Ydw8AHD6LQEPAaQsnApIcd3eb1140XaL3sh3luT3w680PUE5qeWVhm2d46QQYMKDJOMfkTyZDhm/atcaW7jOR9ExpH5DcQxQmY1OCgEmfLFUnwR2a9Nf+KzD6V19iupivuTKRohwj3idHn2MsQ34HROC6fJcaa3uwr/GuZ9x2rRY9NUbt+4PqVZj0BXRz1wYluBNHrRyGCMPMOuHPxbJc6V0F755IMUwp5avLbcSYLkvALiNojB74R/JL2VQ8weNUQiQ3M5KSSZCaitwXZ6rSn1hDslO8kdVinYCXgVPf33aA1hKYcqi9896KPWZxigF2D+7QjJPZN6kRR1Kc5VpLHwS98iDUyzWAoHRJFkLKX9armDvRsj7huaoBZj7WjUkeUVKchXoL/wr6XSyzw2LbUBPYYGjwEUK0xjIGKF11UqpBZjyqyWCzpK0zdWp1Vm4U3Gyos1LCWCRIBrYKnC0Arap3PUKI9hy15NSCzDE0R4Bx0nSLlerVmNh7nWLuDrA6jWwRPAO2CQYBE+UNvq8pxZg5kccneF/RFjDLlerVmNhfglYPNFuj4wYLrgMnHSahuTng7Hb5PO4WoCZm2sP+B2kwDZXh/rCJBvWqPrDxiik+Sq8q0To1wRLEXyFE5Djp0GKASamD3z3U2Sfq0JxYYnVXm1pIy4R2n8i13thCsntHj5HyfeJsdQgtQAThsB3H0WSXBU6C9sUe9o/UJwIRFCRtEDzX+QhH48dJDkHKT8Z8DxRokRBcE+UKFFdaYAJp4GkpcSZIstVoLWwddp9kLxj6Z7eO7TCBgd5McjyWPIlNaYY8ATWKScNMOEIbKadLFeB1sL/P0M=",
+      208,
+      28
+    ]
+  },
+  "G11-W06-L1-Q18": {
+    "prompt": "Solve over the reals. Check for extraneous roots.",
+    "answer": "1",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRhADAABXRUJQVlA4TAQDAAAvwMAGAIUsSJJN2+qDa99n27Zt27Zt27Zt27Zt+1092/2wzl7nzFW8v4j+O3AbSZFcS8dXy29gZBOEuYRDNQMi+vnX4ozo7Roe4Wt9LcJXiBG9c50jfAMORfiK/lB9npDD2zV515fyHsAgCUVsbZMzjot7ila3QkHAkg553JFA71EDKl5kApJldUOs2/J98tjEjLoiisAaL2sSK5xXyJsAAPaYsk5VBtFPkG9rItV3hzd0AdqZ88B+EYt3fyL5tBLcnojXm1ekx5px9ij3QXEVWEqSH+NiXmhpi8S/KJjPvpgRKvVWGDqp1HxbkYoZMH9R/kArFFFWM3xe/fM8IdoJ+eKPoRRNZozV9xP2c4D5xD8rZ6mGIjoVw+H+868fadDjr9fpUOeXkJUwPxEV4o5D1PYTdnVPrB7/1H6ummo0wX2S3AL3QH7Oh9LfKaQ4SumOlDyaBGgEb8+E2qSun/yDbin/+l6cqjPA8n8+xQPOKf8kP9r+qIA8nyjkkRlrdJc1aPLAyAYASDTrF6nrJ+8obpF7h9EmuRBjP/m6MoAj6rEJ5ypI/5pSBiHqV0rlcJ5cCSymAjdITb9Q8DP6SLLdFVv3EwCx0zqjBXCJSqoCiQOEtiX5KxE6UjTPG8P7IQ37OVLPAWySkyxMg7zsndrVq/DOE0Cwui7qAGvtOZqywtuuo2kfcIXCKY5mNOrnUD1HbDEFXOxEfebY/rUusCKv3IWhDrKTkm8hOQWZNP1C4wE/e8wafMAOZdBBMQIxT3tjk5Q3bphJOvgWe25I0hv3Cx2sXKr4d70DJuc76td6X+AgpPohZDrc31I6edFA0y90LHKqTwOnN30jfyz3wSj+tc7icpB8FxVzhGRFPUo50+emcravBct5Tb/Q8dK6xsgCuKbI6gdzf+Vc4GJZT5LjEPujiCvAQTEHgCiZciQywWOltp+Ax1GiRPGCOUqUKOVpkwbvjdxonsbHJUHDs/zrrBdmq4dnXAwT0RFJfol5NaVKch+rf86+T/T9BDyAbQrwPyAE",
+      193,
+      28
+    ]
+  },
+  "G11-W06-L1-Q24": {
+    "prompt": "Solve over the reals. Check for extraneous roots.",
+    "answer": "3/2",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRnYDAABXRUJQVlA4TGoDAAAvz8AGAIUs2rYMSbpt27Z7bNu2bdu2bdu2bdu2bdVbqzMiMiMGteYvov8O3EZSJC/jVen24A1k5gb86cNfqOoTM7P8VpjMjG2DzY3ml8yNfGRmnGpvbvTZZ24U/Mn6Mjqbm7Vnnmk/1Ts/oJC/jWvGfq+F7rsAdxSHVm9ji6xBdo5xza7puleHGC9TA8EZ/IA8n1W7CSAwYxAQcF6kCFKoDq1cAViHZIyyhu0SPRNWsRrCYy8RrbZDX0l3kEfPDZ++t4joYBgiv/Jmo5xxMqEVt6X52z8T0cNycHigo9RHlg9GMy/QCRlU+8IFPwis4zx2D79onExoaYaDu2MK66hJ864ssZywgTEdqTWz4MZ8lB6Ho5WqRuSGoZwy2HbH+G6Z0Pp1VbVNj5GaX30sj2iWTuPkQmdGTTTW/ExClxRvUqGGSZUfjpjAWoyaJEEmtH5dRV44Yp/m4o6ALprqjzn77awG3v1yowNC2M/BBjg+pS+5UPwHqbICOM947u39woBZOXSGJ4ZC69dV4vnmdKjOZegUT0Q/CgsyHStmAcC67VMuR260/FkGOT6TKm9CUYoYlbGQDOgDneGOkdD6dRVYAwAR00ycg7hGtHOQwLJ08E3vi8DpnKOwrYDUb0iVH0Xg84irV5RIZkMitG5dFfbnyBZmZZHnCueX71CiVhd4o+G9iYg2eGI8l6QiEPlE2Vv7qzpcjpLmtb/TXSUMhRbXVfdAPa4P17tchgZZifILPgGOWMAEmAf3rwxTDWClkY9eRrga+eiZ6sJpP9cGY0gJY6FFdeXa6g6F0YizweLJ2Xa8zcBzxjPgAqMDrJFT1S+QqSEc9xArDXz8UgZvwNuvtcwpxkLr1lV1owlIx/niNK3/Ht5SoROaIfA/7op1ijSDw04SEA11ZB5XY6GFdVUag9R8hPLFCv/gnQG3MRdWb1LMgOsZ6oeEn0q0gv12cTzJDanQ4roK5UQd3jyb2qKnLY3glApEtMrKbi/Re2/MUKET7LeRQjKhderKO9HjKvMvvhqsTvNeWa8gwXDJH8yNkPCUaJed1WoiolEI/CTvMOCbgx0GKSETWq+utD2AV7osERZwWkqCoc4HYbKXfTK4WrnnGPWZ6KQLprMf7WAMkrdH+DlVQia0Xl1prydUiHWz9sza8wH9Dw0E",
+      208,
+      28
+    ]
+  },
+  "G11-W06-L1-Q30": {
+    "prompt": "Solve over the reals. Check for extraneous roots.",
+    "answer": "4/3",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRlwDAABXRUJQVlA4TE8DAAAv3sAGAAUtSLJN21Yf69q2bdu2bdu2bdu2bdv32de2dl/MNdcc82HH+4voPwQ3khRJrsXDzFr+Ar3r4F82/0K17ni383cl6N3sHuHltLnu5RSmd3O+i5cz8LCXU+yj4s7SjnlDkdDpytDisQIiZBv82CLzxCeqxAhK1PoPW7a1zRU3KDRl69t/Y1tXvzakYiIAaPwAIE62uEDsK/YYJ57ri2hZIyDyJUuKwj9+tqT+CFz5N7Z1M3W9an7RnmvHa3wffdCPJI8lRJK3Mj+joJNp4it+6Pmer+oi8Vs7lux5TfKPygj53VZd+Z7Kv9RlWKnxxpHmGLDZGtPEVZGXJN8mxkzanDeRMNMWwZ5Oeb55VoluXCciRin3KURUHk1/JUJ7Y4aJXwZjqZJiMArS6mTBOFt1jff0aaDvyW9WzRb6EIqp33xMi55fPUmPuh5jhomPAr8qDiH4k00PQnHYVl3jPV3bG7vnN3X+EloLqM8RWxF6l2/yo8wHGjNMPB+BHsXvwE9a8/O6zB0X93dkRh3aqmu+J3ZPRfJDCco8SYDyjggF0O5jReR9TXOGicciJhWvgPP6F3m4zM86GwEg8WyPtbqCPR3DbXLfcJkPJRH9T4dTCKyKDE8oYJh4COKrPgFHaWeO5M2d0M+n4E1rdQV7+hRjFNn+qsinOgh/SpOiGpDkjuh2N0lscGJv/mqCCL/YqivZU9NcZBFKeBoh7IguRV1gncGjNhsiOB+1honnuXzZ5pRAc1t1BXviVp87lzpLeJoh9CA1usIf+WSvt4aJjwK/aH5N9CPupiKzrbqCPfFN2OwhByVaI2QfNUYi1pkI2CximPhlMJY4Xm8LUPQj7iYig7iuaVv9VCld4oNAewTvocZcRLjIwUj9UcI0cRXNu6XptDr50FBc17Cti8UBDWiuO4J3U2O9X9Ah8nk0zJUwTXxJfa9bDwnfWnG27y3l40Vt+F0Q1zVr6+aR/1qd36JGjRoevl9/rwLJE0CMvOoMJ/cH+W0gyfGI80rIIDE5S/2kEukCrTgIRM2cM7EPwlZRXFfU1jkNX+iTOqeg0k8zDXkuPOaozxLxMFzINbES5Hil6IEJWv1OOx5PrZoion+UXP1+J8V1RW3/7w0BAA==",
+      223,
+      28
+    ]
+  },
+  "G11-W06-L1-Q36": {
+    "prompt": "Solve over the reals. Check for extraneous roots.",
+    "answer": "3/2",
+    "answerVariables": [],
+    "textbookFormula": [
+      "UklGRuwCAABXRUJQVlA4TOACAAAvz8AGAIUk2NYO2znPto1RbNu2bdsZ2rZtc2TbdvJsW8n9qnK7/7/zdVJdmUX034HbSIrk3oPlrTsNvIEMrvC31z+oX5LBfJa0IYNxeanRmPDeaDQng/F8htGYd9totPopEusCRPFLOjS1oSPCRB708LULHx/P5M2i1v42rrUWZOqWVoOYoSTSFrpYBwBCuyzhXdMVHq9YfAMQWCsICHijT1pNNp0R2YvuDKLQVGpPy7mn1oi8scLcUioYiIhiDl995n8nonthiCzWJa0mnfMFEt3D3zHRUsdEeqIhEVFxBLZxKFKlvgdc0CWt2COTWU43EuiKy1Fqe+CWqfhtwzGZWb49DikeYAGaEme5Ybk8LrNf8ywfmh3fIXAUg0jgZ0XM/S2rMgaamN0FYhRuwf4XozJHbJLHZfbuasBcswGJaqne3mkidAmOyVTUGB3KiNke2JoU4oAfwmbWUFJJUqeAN9K4/CuzyxFRWRtS64PDJERNMOlnVzQsJG6r4EcKBcBz4egKSUXJZIWiszwuv3v4THRtido5tCOJR7DtiSpZxG4hQlQtCbjLt60tfBKkcXXwy3c50eS3Kpn+TtEy1AuITKI/+WtZ3rj8GgCXRySJy5lWVCPrEbUQPATWkYxpIHCaSN70asFV1fS02i3ezMQ0DE53iMRx+dMqm7xF0qvpalXh4/e7vAFvvykKM2GNRkT8K3eBaMFpPIeYRsHxJpmJ4+qxQkVOOxbeFBHVULNl8H/iigs6yLfHQdW414SpkYyHwzVSEMbVB/Vo30Y8CEhWdsH1JS1A+Z86JOohmJds4dk2GfZXyEwWVx8HbIaQZmes7G4R5Xpjlw5eKeeNgxBWzGI27C+TgiyuPjKsT2l23c7qLBHRGgQWMIj18vJygaWXl1cXxXNsV87r3V8QhweAb0NlLZHF5U2rrqF5Wj1zwU5l0w7GEgZRUJX6ie5387ENHRdHLG4KewtZXN60/z9F",
+      208,
+      28
+    ]
+  }
+});
